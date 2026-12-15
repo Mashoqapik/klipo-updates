@@ -1,11 +1,11 @@
 {
-  "version": "1.11.2",
-  "date": "2026-12-15T14:35:41.618Z",
-  "notes": "Nouveaux sons pour le pack Klipo : de vrais sons système d'Android, nets et discrets.",
+  "version": "1.11.3",
+  "date": "2026-12-15T14:41:03.063Z",
+  "notes": "Un seul son pour tout le monde : les packs Bulle, Arcade et Déclic sont retirés.",
   "light": {
-    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.2.asar",
-    "sha256": "fc7b6635394cae9dce151f5a1e1ff2777249cfceebf61fffbc531f8d44d2c894",
-    "size": 3141920,
+    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.3.asar",
+    "sha256": "f78c611ad2d37755f1952798e37cd3e02a67719715c445275e75fcd88dc8954d",
+    "size": 1605800,
     "minShell": "1.9.5"
   },
   "full": {
@@ -14,5 +14,5 @@
     "sha256": "02a2a97479fe379bbbdf4668f5613c316809fb9089fd14a5ad9076dc0ffe577d",
     "size": 169611286
   },
-  "signature": "nGQlITWfof3j2pRzSqPOPvjuFd6zqeLHt9gPSrzEAeKG3IEgEAUEKlUFDSk9zrbvYDz+wvZL8XVOuu2XLIkfCA=="
+  "signature": "PGABYbXVqHFAnPG7xi2a8QlXQKdX57jX3TPyc+Wqai0/VmCmMh2QGOwwENdw9Ibi90ArbrMiHCV78vQY7VJrBw=="
 }
