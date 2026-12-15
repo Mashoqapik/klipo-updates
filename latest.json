@@ -1,11 +1,11 @@
 {
-  "version": "1.11.9",
-  "date": "2026-12-15T18:38:42.121Z",
-  "notes": "Couper Voicemeeter garde le son des jeux qui passent par Voicemeeter.",
+  "version": "1.11.10",
+  "date": "2026-12-15T22:28:33.136Z",
+  "notes": "Retour au son du PC complet, comme avant.",
   "light": {
-    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.9.asar",
-    "sha256": "f8c8e493369fcfd7d5854ee13b8ef4c0451ae04bda278c655def7c0f451f83f4",
-    "size": 2072100,
+    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.10.asar",
+    "sha256": "c3dea47abf6f9f8e9746476464f9a58ad5c6238671987158fd372d4caa595365",
+    "size": 1624545,
     "minShell": "1.9.5"
   },
   "full": {
@@ -14,5 +14,5 @@
     "sha256": "02a2a97479fe379bbbdf4668f5613c316809fb9089fd14a5ad9076dc0ffe577d",
     "size": 169611286
   },
-  "signature": "4Bd4wQp5//etw/O8/sb1Gw4OGkzEfuQOpy9poEFx7eITHcIKgu22n6uJ0vF84I0G87o3TRcaSEmbs95Mk/WeCw=="
+  "signature": "JPMzO81nuGRPeFH+DDC/KKsomSucqbCmmkUL4ouw8NU/SmuaqoQMckXCasi1AJIN4k09DlsKEcGrHVRvrfcmBw=="
 }
