@@ -1,11 +1,11 @@
 {
-  "version": "1.11.11",
-  "date": "2026-12-15T22:42:17.257Z",
-  "notes": "Les enregistrements arrivent tout de suite dans tes clips.",
+  "version": "1.11.12",
+  "date": "2026-12-15T23:17:36.591Z",
+  "notes": "Clips jamais perdus, enregistrements recollés après une relance, nettoyage des fichiers temporaires.",
   "light": {
-    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.11.asar",
-    "sha256": "bd749d6da11c421fee879b9827963d9daba6c4624f25eea1182ae4da70be572d",
-    "size": 1626011,
+    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.12.asar",
+    "sha256": "994d5e32e17674699d6dffb60bd8af60e376aa041dc37c7467845a9dc983305c",
+    "size": 1633568,
     "minShell": "1.9.5"
   },
   "full": {
@@ -14,5 +14,5 @@
     "sha256": "02a2a97479fe379bbbdf4668f5613c316809fb9089fd14a5ad9076dc0ffe577d",
     "size": 169611286
   },
-  "signature": "cZM3RVQoeABjkhE5P8iSfp36jvQ5FnoD+3qg57uOl/aCxN9hy0q1nagoKq5UM4fzmJFu/A5NMe1CEq1XjZuKBA=="
+  "signature": "2mfHxUfEfVF0M9yG3+tCLlf/8EcP+ltPoD3uzuXJsaUJkKFUijZcx1ktAi8WBTBbyeNlakBO7AAHPRM7iIHhBg=="
 }
