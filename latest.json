@@ -1,11 +1,11 @@
 {
-  "version": "1.11.7",
-  "date": "2026-12-15T17:48:06.745Z",
-  "notes": "Nouveau : couper le son de certaines applis dans les clips (Paramètres > Son).",
+  "version": "1.11.8",
+  "date": "2026-12-15T18:11:34.873Z",
+  "notes": "Le son est calé sur l'image dès le début de la capture.",
   "light": {
-    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.7.asar",
-    "sha256": "d0a22cdfcfc92f1470f2dc41353a084400a05fe599a1bc26bfb62442eb96e448",
-    "size": 1971199,
+    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.8.asar",
+    "sha256": "9c119cfcb58593ea7380604b234379692481a3bc73136eb05b8772d5f23f8c30",
+    "size": 1973154,
     "minShell": "1.9.5"
   },
   "full": {
@@ -14,5 +14,5 @@
     "sha256": "02a2a97479fe379bbbdf4668f5613c316809fb9089fd14a5ad9076dc0ffe577d",
     "size": 169611286
   },
-  "signature": "2XlACZXvZuhQ3Es4QO/iIAKwxp6DCVLEfzyDe/m5bHfySHx/eW6CDFrZZ/ih3Ijg9b2EGHYWw239sPUl/ptOCg=="
+  "signature": "0Vx/4TDkDr+qKU8BrYCbLQRMtCbwoVoFIt2fSHUfDboEjuGXPdSIBHegHaeZvTo4sQWcujEN2dm3ge09YeCmCQ=="
 }
