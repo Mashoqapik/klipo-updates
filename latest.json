@@ -1,11 +1,11 @@
 {
-  "version": "1.11.6",
-  "date": "2026-12-15T15:32:09.976Z",
-  "notes": "Capture prioritaire sur la carte graphique : l'image ne se fige plus en jeu.",
+  "version": "1.11.7",
+  "date": "2026-12-15T17:48:06.745Z",
+  "notes": "Nouveau : couper le son de certaines applis dans les clips (Paramètres > Son).",
   "light": {
-    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.6.asar",
-    "sha256": "62581cc038c577bcc466d250515cfc13020ac01cdc80608fef64c8927de762b9",
-    "size": 1617004,
+    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.7.asar",
+    "sha256": "d0a22cdfcfc92f1470f2dc41353a084400a05fe599a1bc26bfb62442eb96e448",
+    "size": 1971199,
     "minShell": "1.9.5"
   },
   "full": {
@@ -14,5 +14,5 @@
     "sha256": "02a2a97479fe379bbbdf4668f5613c316809fb9089fd14a5ad9076dc0ffe577d",
     "size": 169611286
   },
-  "signature": "F/zNCrrbGvmYgOQk1KU+LtwroKbtuArbng0Fz/mVBv9RTVctvmQ5dOEeNsam9Vf3F32etp4re7F5t+2sPx5HBg=="
+  "signature": "2XlACZXvZuhQ3Es4QO/iIAKwxp6DCVLEfzyDe/m5bHfySHx/eW6CDFrZZ/ih3Ijg9b2EGHYWw239sPUl/ptOCg=="
 }
