@@ -1,11 +1,11 @@
 {
-  "version": "1.11.0",
-  "date": "2026-12-15T13:57:17.252Z",
-  "notes": "Fini les saccades au moment de clipper : le son passe par un fil séparé et ne peut plus figer l'image.",
+  "version": "1.11.1",
+  "date": "2026-12-15T14:16:42.732Z",
+  "notes": "« Tout l'écran » passe à la capture moderne de Windows : fini l'image figée ou en boucle. Le son reste synchro.",
   "light": {
-    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.0.asar",
-    "sha256": "5120aaaf6503bc26e81a3d1505868136dc1a8cffdd67177d81337a4e382673a0",
-    "size": 3286583,
+    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.1.asar",
+    "sha256": "247c0ed529e8a1cfeff614f34bb7278f9496180777a99812323f415b89942554",
+    "size": 3289171,
     "minShell": "1.9.5"
   },
   "full": {
@@ -14,5 +14,5 @@
     "sha256": "02a2a97479fe379bbbdf4668f5613c316809fb9089fd14a5ad9076dc0ffe577d",
     "size": 169611286
   },
-  "signature": "o0DCsLbkL6j8q7oMQqe1HfmdTryN4M+gBM95mPUxorQ3nrUFGyEMPUm3/eLFSEz9Ly5Gf28YZWgkgBLkSl2WDQ=="
+  "signature": "VKCjUvziYEvx6ixo6gSLjz4Ly7ummQLDIk7mPO8/KJgD+ev+tI7rz6tQYQue5N+Ge2hE1CjE4Vgo+fYhGr7dAA=="
 }
