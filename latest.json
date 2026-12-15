@@ -1,11 +1,11 @@
 {
-  "version": "1.11.4",
-  "date": "2026-12-15T14:59:02.241Z",
-  "notes": "Les enregistrements ne restent plus bloqués sur Chargement, et un enregistrement lancé juste après l'ouverture n'est plus effacé.",
+  "version": "1.11.5",
+  "date": "2026-12-15T15:19:24.026Z",
+  "notes": "Fini l'image figée dans les clips en jeu : la capture ne se bloque plus quand le disque est lent.",
   "light": {
-    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.4.asar",
-    "sha256": "2e7069248c764ec2c70e4e6a3f0391de82e82488733b76f9d55d524724ed4bb6",
-    "size": 1610646,
+    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.5.asar",
+    "sha256": "327a1e8ec5765640ea29cb9c87f2fc58d2b8ff516c52fdde571f8b3dc0ab8a92",
+    "size": 1612155,
     "minShell": "1.9.5"
   },
   "full": {
@@ -14,5 +14,5 @@
     "sha256": "02a2a97479fe379bbbdf4668f5613c316809fb9089fd14a5ad9076dc0ffe577d",
     "size": 169611286
   },
-  "signature": "yyO3VSyKJLbMjoiIuOcQtnunVOBtzrJhCMoN+EivJVL5u5JIZUB2Ju+PS2luNvjpfJVI2PoXP9T+ru2L6KpEAA=="
+  "signature": "s5yb5hOFZGhcMfpVnTRovLrzw6guNwlDRbIwpWbjEhYBr3bXhvZ8F/s8wp2wp48yluUruwjkNaakJyE7dBWoCw=="
 }
