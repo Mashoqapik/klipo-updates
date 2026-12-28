@@ -1,11 +1,11 @@
 {
-  "version": "1.11.13",
-  "date": "2026-12-16T19:29:36.899Z",
-  "notes": "Raccourcis avec Alt plus simples à choisir.",
+  "version": "1.11.14",
+  "date": "2026-12-28T12:48:07.322Z",
+  "notes": "Clips plus rapides en rafale, sauvegarde en priorité normale, diagnostic de lenteur dans le journal.",
   "light": {
-    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.13.asar",
-    "sha256": "dbf3bce6ee9113b1a354b5e96359da95dcd2c8c510425060e0ad5995d57e2266",
-    "size": 1637499,
+    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.14.asar",
+    "sha256": "f4204233a1f9c09376457ae9eefbe5877bca788ecae8bf823bd317613069f7fd",
+    "size": 1642034,
     "minShell": "1.9.5"
   },
   "full": {
@@ -14,5 +14,5 @@
     "sha256": "02a2a97479fe379bbbdf4668f5613c316809fb9089fd14a5ad9076dc0ffe577d",
     "size": 169611286
   },
-  "signature": "3yZJhK16qu/pSludTgWyOGVWXX3pnad/bvMEgcjQVQzHFoWpU79p/1H88MmE/GIIeIFB24x4Orm/ihFOkxzMBw=="
+  "signature": "Vap3b/z4ylm0+9s8gg/pF8ppofrUJwsXmKWYVfJCEEAIkJyUfFQMhA1unNGfw3aI0pzgDA1Z92eHtuTLF8TmDw=="
 }
