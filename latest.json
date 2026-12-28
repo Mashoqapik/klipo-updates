@@ -1,11 +1,11 @@
 {
-  "version": "1.11.16",
-  "date": "2026-12-28T13:12:19.048Z",
-  "notes": "Son des clips monté avec douceur, sans saturation.",
+  "version": "1.11.17",
+  "date": "2026-12-28T15:12:16.286Z",
+  "notes": "Plus de clips en boucle quand on appuie plusieurs fois, capture Windows plus fiable.",
   "light": {
-    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.16.asar",
-    "sha256": "4b748a7eb9ae0edab07b84013fb10b3f104924a0ffaecb6441d5bb1941608093",
-    "size": 1648957,
+    "url": "https://raw.githubusercontent.com/Mashoqapik/klipo-updates/main/light/app-1.11.17.asar",
+    "sha256": "7d47ebf256f669a95042b23942768ba0e2464d66e67b2550a546f24663ab151d",
+    "size": 1653931,
     "minShell": "1.9.5"
   },
   "full": {
@@ -14,5 +14,5 @@
     "sha256": "02a2a97479fe379bbbdf4668f5613c316809fb9089fd14a5ad9076dc0ffe577d",
     "size": 169611286
   },
-  "signature": "b9Mk5necH0Lzfcomak0d20UcurJ6wobuBm1JHNe5+tne11wK6t79Mi+9xovjpQPCVZBa/he2v+FAteq+ai7gDQ=="
+  "signature": "qcmfyPtmqurQBJzfRNd8GHyuO+DKfUIh+1lHI+oN+SxkNaddK3nEeadbN+/6ftuUCFW1m2tLFEwjTqXb+mK5Aw=="
 }
